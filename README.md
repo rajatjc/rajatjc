@@ -257,7 +257,7 @@ Java and Spring Boot microservices for ESG reporting, on Kafka, Cassandra and Ku
 - 👀 **Starred** [JustVugg/colibri](https://github.com/JustVugg/colibri) — 2026-11-16
 
 ---
-*Last updated: 2026-12-03 14:02 UTC*
+*Last updated: 2026-12-04 09:21 UTC*
 <!--END:recent-->
 
 </details>
