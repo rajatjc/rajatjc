@@ -10,12 +10,13 @@ from xml.sax.saxutils import escape
 # (command, [output lines]). Output segments are (text, color-role) pairs.
 SESSION = [
     ("whoami", [[("Rajat Sharma", "name"), (" · Software Developer @ IBM · Toronto, ON", "text")]]),
-    ("cat now.txt", [[("Building Maximo's multi-tenant SaaS on Kubernetes + OpenShift", "text")],
-                     [("Go · Python · Helm · Tekton · Argo CD · Terraform · AWS", "dim")]]),
-    ("kubectl get projects", [
-        [("NAME            STATUS    STACK", "dim")],
-        [("loonie-ledger   ", "name"), ("Running", "ok"), ("   Java · Python · Node.js · Redis Streams", "text")],
-        [("lsm-kv          ", "name"), ("Running", "ok"), ("   Java 21 · WAL · SSTables · Bloom filters", "text")],
+    ("cat now.txt", [[("Working on deployment tools for IBM Maximo", "text")],
+                     [("Go · Python · TypeScript · Kubernetes", "dim")]]),
+    ("ls projects", [
+        [("NAME            STACK", "dim")],
+        [("utter           ", "name"), ("Swift · Core ML · Parakeet · Whisper", "text")],
+        [("loonie-ledger   ", "name"), ("Java · Python · Node.js · Redis Streams", "text")],
+        [("lsm-kv          ", "name"), ("Java 21 · WAL · SSTables · Bloom filters", "text")],
     ]),
     ("echo $CONTACT", [[("rajatjc.github.io · linkedin.com/in/rajatjc · rajat.jc@gmail.com", "link")]]),
 ]
